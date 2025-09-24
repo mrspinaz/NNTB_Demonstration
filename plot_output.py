@@ -635,7 +635,7 @@ band_num = 13 #Band number to extract m_eff from. Count starts from first target
 
 Plot_Bands(DFT_filename,H_filename,skip_bands,target_bands,Ef, Eg, a, b)
 #Plot_CB_Surf(DFT_filename,H_filename,skip_bands,target_bands, Ef, a, b)
-#Plot_Hamiltonian(H_filename)
+Plot_Hamiltonian(H_filename)
 #Extract_Effective_Mass(DFT_filename, H_filename, skip_bands, target_bands, Ef, a, b, band_extremum_kpoint, fitting_area, tol)
 #Extract_Effective_Mass_From_DFT(DFT_filename, H_filename, skip_bands, target_bands, 
 #                                Ef, a, b, band_extremum_kpoint, tol, radius,band_num)
