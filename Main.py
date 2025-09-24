@@ -87,7 +87,7 @@ learn_rate = 0.002
 regularization_factor = 1.2e-5 #Controls Hamiltonian sparsity. Adjust as needed.
 regularization_factor_ext = 0e-5 #For double gamma, should be larger than regularization_factor
 L2_factor = 0e-5
-converge_target = 0.002
+converge_target = 0.0022
 max_iter = 3400
 
 def main():

@@ -303,7 +303,7 @@ class TBNN_V2_optimized:
         valence_band = extracted_bands[:,v]
 
         bandgap = np.min(conduction_band) - np.max(valence_band)
-        print("Ec = " , np.min(conduction_band) , "Ev = " , np.max(valence_band))
+        #print("Ec = " , np.min(conduction_band) , "Ev = " , np.max(valence_band))
         bandgap_shift = self.experimental_bandgap - bandgap
         
         extracted_bands[:,c:] += bandgap_shift/2
@@ -312,7 +312,7 @@ class TBNN_V2_optimized:
         #For testing
         new_conduction_band = extracted_bands[:,c]
         new_valence_band = extracted_bands[:,v]
-        print("Ec = " , np.min(new_conduction_band) , "Ev = " , np.max(new_valence_band))
+        #print("Ec = " , np.min(new_conduction_band) , "Ev = " , np.max(new_valence_band))
     
     def create_weight_mat(self,c,v):
         num_cb = self.target_bands - c
@@ -320,7 +320,7 @@ class TBNN_V2_optimized:
         cb_weights = np.array([1,1,1,1,1,0,0,0,0,0])
         vb_weights = np.array([0,0,0,0,0,0,1,1,1,1,1,1])
         band_weights = np.concatenate((vb_weights, cb_weights))
-        print(band_weights)
+        #print(band_weights)
         return tf.convert_to_tensor(band_weights, dtype=tf.float32)
        
 
